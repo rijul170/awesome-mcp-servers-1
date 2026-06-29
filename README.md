@@ -460,6 +460,9 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.worldvectorlogo.com/logos/thales-1.svg" height="14"/> [CAKM](https://github.com/sanyambassi/thales-cdsp-cakm-mcp-server) - MCP server for Thales CDSP CAKM integration, enabling secure key management, cryptographic operations, and compliance monitoring through AI assistants for Ms SQL and Oracle Databases.
 - <img src="https://cdn.worldvectorlogo.com/logos/thales-1.svg" height="14"/> [CRDP](https://github.com/sanyambassi/thales-cdsp-crdp-mcp-server) - MCP server for Thales CipherTrust Manager RestFul Data Protection service.
 - <img src="https://cdn.worldvectorlogo.com/logos/thales-1.svg" height="14"/> [CSM](https://github.com/sanyambassi/thales-cdsp-csm-mcp-server) - MCP server for Thales CipherTrust Secrets Management
+- <img src="https://www.crowdstrike.com/favicon.ico" height="14"/> [falcon-mcp](https://github.com/rijul170/falcon-mcp) - CrowdStrike Falcon MCP server. AI-powered EDR investigation, threat hunting, RTR remote response, and MSSP Flight Control multi-tenant management. Python, 1,296 tools.
+- <img src="https://www.sophos.com/favicon.ico" height="14"/> [sophos-central-mcp](https://github.com/rijul170/sophos-central-mcp) - Sophos Central MCP server. Endpoint security, MSSP multi-tenant management, Live Discover SQL queries, email and firewall protection. TypeScript, 334 tools.
+- <img src="https://www.alertlogic.com/favicon.ico" height="14"/> [alertlogic-mcp](https://github.com/rijul170/alertlogic-mcp) - Alert Logic MDR MCP server. AI-powered incident response, SIEM log search, SOAR automation, and vulnerability management for SOC/MSSP teams. Python, 473 tools.
 
 <br />
 
